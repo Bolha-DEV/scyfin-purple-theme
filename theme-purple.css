@@ -1,0 +1,7 @@
+:root {
+    --primary-r: 170;
+    --primary-g: 98;
+    --primary-b: 222;
+    --primary-accent-color: rgba(var(--primary-r), var(--primary-g), var(--primary-b), 1.0);
+    --secondary-accent-color: rgba(170, 98, 222, 0.2);
+}
