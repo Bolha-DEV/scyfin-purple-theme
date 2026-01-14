@@ -1,7 +1,23 @@
 :root {
-    --primary-r: 170;
-    --primary-g: 98;
-    --primary-b: 222;
-    --primary-accent-color: rgba(var(--primary-r), var(--primary-g), var(--primary-b), 1.0);
-    --secondary-accent-color: rgba(170, 98, 222, 0.2);
+  --primary-alt1: linear-gradient(135deg, rgb(calc(var(--primary-r) - 30), calc(var(--primary-g) - 30), calc(var(--primary-b) - 30), 1), rgb(calc(var(--primary-r) + 30), calc(var(--primary-g) - 50), calc(var(--primary-b) + 30), 1));
+  --primary-alt2: linear-gradient(135deg, rgb(calc(var(--primary-r) - 30), calc(var(--primary-g) - 30), calc(var(--primary-b) - 30), 0.85), rgb(calc(var(--primary-r) + 30), calc(var(--primary-g) - 50), calc(var(--primary-b) + 30), 0.85));
+  --primary-alt3: linear-gradient(135deg, rgb(calc(var(--primary-r) - 30), calc(var(--primary-g) - 30), calc(var(--primary-b) - 30), 0.7), rgb(calc(var(--primary-r) + 30), calc(var(--primary-g) - 50), calc(var(--primary-b) + 30), 0.7));
+  --primary-alt4: linear-gradient(135deg, rgb(calc(var(--primary-r) - 30), calc(var(--primary-g) - 30), calc(var(--primary-b) - 30), 0.55), rgb(calc(var(--primary-r) + 30), calc(var(--primary-g) - 50), calc(var(--primary-b) + 30), 0.55));
+  --primary-alt5: linear-gradient(135deg, rgb(calc(var(--primary-r) - 30), calc(var(--primary-g) - 30), calc(var(--primary-b) - 30), 0.4), rgb(calc(var(--primary-r) + 30), calc(var(--primary-g) - 50), calc(var(--primary-b) + 30), 0.4));
+}
+
+.defaultCardBackground1 {
+  background: var(--primary-alt1) !important;
+}
+.defaultCardBackground2 {
+  background: var(--primary-alt2) !important;
+}
+.defaultCardBackground3 {
+  background: var(--primary-alt3) !important;
+}
+.defaultCardBackground4 {
+  background: var(--primary-alt4) !important;
+}
+.defaultCardBackground5 {
+  background: var(--primary-alt5) !important;
 }
